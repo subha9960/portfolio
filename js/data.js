@@ -13,8 +13,8 @@ const PORTFOLIO_DATA = {
     github: "https://github.com/subha9960",
     phone: "+91-9339204526",
     location: "Kolkata, West Bengal, India",
-    cvPath: "docs/Subhamoy_Panja_CV.pdf",
-    imagePath: "assets/profile.png"
+    cvPath: "/docs/Subhamoy_Panja_CV.pdf",
+    imagePath: "/assets/profile.png"
   },
 
   stats: [
@@ -220,224 +220,224 @@ const PORTFOLIO_DATA = {
       "id": 1,
       "title": "Naalayak Live Concert \u2014 Sanskriti JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_01.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_01.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 2,
       "title": "Naalayak Live Concert \u2014 Sanskriti JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_02.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_02.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 3,
       "title": "Naalayak Live Concert \u2014 Sanskriti JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_03.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_03.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 4,
       "title": "Sanskriti Cultural Performance \u2014 JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_04.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_04.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 5,
       "title": "Sanskriti Cultural Performance \u2014 JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_05.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_05.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 6,
       "title": "Sanskriti Cultural Performance \u2014 JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_06.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_06.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 7,
       "title": "Sanskriti Cultural Performance \u2014 JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_07.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_07.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 8,
       "title": "Sanskriti Cultural Performance \u2014 JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_08.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_08.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 9,
       "title": "Sanskriti Cultural Performance \u2014 JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_09.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_09.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 10,
       "title": "TRAP India Concert Series \u2014 Sanskriti JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_10.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_10.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 11,
       "title": "TRAP India Concert Series \u2014 Sanskriti JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_11.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_11.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 12,
       "title": "TRAP India Concert Series \u2014 Sanskriti JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_12.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_12.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 13,
       "title": "TRAP India Concert Series \u2014 Sanskriti JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_13.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_13.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 14,
       "title": "TRAP India Concert Series \u2014 Sanskriti JU",
       "category": "College Events",
-      "folderPath": "assets/photography/college_events/",
-      "image": "assets/photography/college_events/college_event_14.webp",
+      "folderPath": "/assets/photography/college_events/",
+      "image": "/assets/photography/college_events/college_event_14.webp",
       "desc": "Authentic college event photography click captured at Jadavpur University."
     },
     {
       "id": 15,
       "title": "Kolkata City Vibes & Street Series",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_01.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_01.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     },
     {
       "id": 16,
       "title": "Kolkata City Vibes & Street Series",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_02.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_02.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     },
     {
       "id": 17,
       "title": "Kolkata City Vibes & Street Series",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_03.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_03.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     },
     {
       "id": 18,
       "title": "Kolkata City Vibes & Street Series",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_04.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_04.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     },
     {
       "id": 19,
       "title": "Kolkata City Vibes & Street Series",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_05.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_05.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     },
     {
       "id": 20,
       "title": "Kolkata Frames \u2014 Urban Reflections",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_06.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_06.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     },
     {
       "id": 21,
       "title": "Kolkata Frames \u2014 Urban Reflections",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_07.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_07.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     },
     {
       "id": 22,
       "title": "Kolkata Frames \u2014 Urban Reflections",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_08.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_08.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     },
     {
       "id": 23,
       "title": "Digha Coast & Seascape Series",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_09.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_09.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     },
     {
       "id": 24,
       "title": "Digha Coast & Seascape Series",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_10.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_10.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     },
     {
       "id": 25,
       "title": "Orbit of Sparks \u2014 Light Painting",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_11.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_11.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     },
     {
       "id": 26,
       "title": "Orbit of Sparks \u2014 Light Painting",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_12.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_12.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     },
     {
       "id": 27,
       "title": "Orbit of Sparks \u2014 Light Painting",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_13.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_13.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     },
     {
       "id": 28,
       "title": "A Mother Love \u2014 Human Perspective",
       "category": "Personal Clicks",
-      "folderPath": "assets/photography/normal_photos/",
-      "image": "assets/photography/normal_photos/normal_photo_14.webp",
+      "folderPath": "/assets/photography/normal_photos/",
+      "image": "/assets/photography/normal_photos/normal_photo_14.webp",
       "desc": "Authentic personal camera click \u2014 street, landscape & light painting photography."
     }
   ]
@@ -449,6 +449,6 @@ const PORTFOLIO_DATA = {
     degree: "Bachelor of Engineering in Chemical Engineering",
     period: "2023 – Present",
     address: "188, Raja S.C. Mallick Road, Jadavpur, Kolkata, West Bengal - 700032, India",
-    image: "assets/jadavpur_university.png"
+    image: "/assets/jadavpur_university.png"
   }
 };
