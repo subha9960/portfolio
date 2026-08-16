@@ -1,0 +1,20 @@
+# Environment files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Dependency directories
+node_modules/
+
+# Production build outputs
+dist/
+build/
+.next/
+.vercel/
+
+# System / Log files
+.DS_Store
+Thumbs.db
+*.log
